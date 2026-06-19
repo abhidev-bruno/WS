@@ -1,0 +1,169 @@
+info:
+  name: WS Large Text Body
+  type: websocket
+  seq: 3
+
+websocket:
+  url: ws://localhost:8080/ws/echo
+  message:
+    type: text
+    data: |-
+      LARGE TEXT WEBSOCKET MESSAGE
+      ==============================
+      Generated for Bruno WebSocket large-body testing on 2026-06-18.
+      
+      Paragraph 1 :: Large text WebSocket message body for Bruno compatibility testing. Record=1 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz1
+      Paragraph 2 :: Large text WebSocket message body for Bruno compatibility testing. Record=2 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz2
+      Paragraph 3 :: Large text WebSocket message body for Bruno compatibility testing. Record=3 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz3
+      Paragraph 4 :: Large text WebSocket message body for Bruno compatibility testing. Record=4 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz4
+      Paragraph 5 :: Large text WebSocket message body for Bruno compatibility testing. Record=5 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz5
+      Paragraph 6 :: Large text WebSocket message body for Bruno compatibility testing. Record=6 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz6
+      Paragraph 7 :: Large text WebSocket message body for Bruno compatibility testing. Record=7 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz7
+      Paragraph 8 :: Large text WebSocket message body for Bruno compatibility testing. Record=8 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz8
+      Paragraph 9 :: Large text WebSocket message body for Bruno compatibility testing. Record=9 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz9
+      Paragraph 10 :: Large text WebSocket message body for Bruno compatibility testing. Record=10 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz10
+      Paragraph 11 :: Large text WebSocket message body for Bruno compatibility testing. Record=11 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz11
+      Paragraph 12 :: Large text WebSocket message body for Bruno compatibility testing. Record=12 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz12
+      Paragraph 13 :: Large text WebSocket message body for Bruno compatibility testing. Record=13 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz13
+      Paragraph 14 :: Large text WebSocket message body for Bruno compatibility testing. Record=14 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz14
+      Paragraph 15 :: Large text WebSocket message body for Bruno compatibility testing. Record=15 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz15
+      Paragraph 16 :: Large text WebSocket message body for Bruno compatibility testing. Record=16 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz16
+      Paragraph 17 :: Large text WebSocket message body for Bruno compatibility testing. Record=17 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz17
+      Paragraph 18 :: Large text WebSocket message body for Bruno compatibility testing. Record=18 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz18
+      Paragraph 19 :: Large text WebSocket message body for Bruno compatibility testing. Record=19 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz19
+      Paragraph 20 :: Large text WebSocket message body for Bruno compatibility testing. Record=20 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz20
+      Paragraph 21 :: Large text WebSocket message body for Bruno compatibility testing. Record=21 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz21
+      Paragraph 22 :: Large text WebSocket message body for Bruno compatibility testing. Record=22 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz22
+      Paragraph 23 :: Large text WebSocket message body for Bruno compatibility testing. Record=23 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz23
+      Paragraph 24 :: Large text WebSocket message body for Bruno compatibility testing. Record=24 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz24
+      Paragraph 25 :: Large text WebSocket message body for Bruno compatibility testing. Record=25 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz25
+      Paragraph 26 :: Large text WebSocket message body for Bruno compatibility testing. Record=26 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz26
+      Paragraph 27 :: Large text WebSocket message body for Bruno compatibility testing. Record=27 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz27
+      Paragraph 28 :: Large text WebSocket message body for Bruno compatibility testing. Record=28 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz28
+      Paragraph 29 :: Large text WebSocket message body for Bruno compatibility testing. Record=29 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz29
+      Paragraph 30 :: Large text WebSocket message body for Bruno compatibility testing. Record=30 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz30
+      Paragraph 31 :: Large text WebSocket message body for Bruno compatibility testing. Record=31 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz31
+      Paragraph 32 :: Large text WebSocket message body for Bruno compatibility testing. Record=32 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz32
+      Paragraph 33 :: Large text WebSocket message body for Bruno compatibility testing. Record=33 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz33
+      Paragraph 34 :: Large text WebSocket message body for Bruno compatibility testing. Record=34 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz34
+      Paragraph 35 :: Large text WebSocket message body for Bruno compatibility testing. Record=35 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz35
+      Paragraph 36 :: Large text WebSocket message body for Bruno compatibility testing. Record=36 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz36
+      Paragraph 37 :: Large text WebSocket message body for Bruno compatibility testing. Record=37 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz37
+      Paragraph 38 :: Large text WebSocket message body for Bruno compatibility testing. Record=38 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz38
+      Paragraph 39 :: Large text WebSocket message body for Bruno compatibility testing. Record=39 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz39
+      Paragraph 40 :: Large text WebSocket message body for Bruno compatibility testing. Record=40 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz40
+      Paragraph 41 :: Large text WebSocket message body for Bruno compatibility testing. Record=41 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz41
+      Paragraph 42 :: Large text WebSocket message body for Bruno compatibility testing. Record=42 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz42
+      Paragraph 43 :: Large text WebSocket message body for Bruno compatibility testing. Record=43 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz43
+      Paragraph 44 :: Large text WebSocket message body for Bruno compatibility testing. Record=44 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz44
+      Paragraph 45 :: Large text WebSocket message body for Bruno compatibility testing. Record=45 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz45
+      Paragraph 46 :: Large text WebSocket message body for Bruno compatibility testing. Record=46 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz46
+      Paragraph 47 :: Large text WebSocket message body for Bruno compatibility testing. Record=47 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz47
+      Paragraph 48 :: Large text WebSocket message body for Bruno compatibility testing. Record=48 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz48
+      Paragraph 49 :: Large text WebSocket message body for Bruno compatibility testing. Record=49 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz49
+      Paragraph 50 :: Large text WebSocket message body for Bruno compatibility testing. Record=50 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz50
+      Paragraph 51 :: Large text WebSocket message body for Bruno compatibility testing. Record=51 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz51
+      Paragraph 52 :: Large text WebSocket message body for Bruno compatibility testing. Record=52 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz52
+      Paragraph 53 :: Large text WebSocket message body for Bruno compatibility testing. Record=53 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz53
+      Paragraph 54 :: Large text WebSocket message body for Bruno compatibility testing. Record=54 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz54
+      Paragraph 55 :: Large text WebSocket message body for Bruno compatibility testing. Record=55 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz55
+      Paragraph 56 :: Large text WebSocket message body for Bruno compatibility testing. Record=56 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz56
+      Paragraph 57 :: Large text WebSocket message body for Bruno compatibility testing. Record=57 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz57
+      Paragraph 58 :: Large text WebSocket message body for Bruno compatibility testing. Record=58 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz58
+      Paragraph 59 :: Large text WebSocket message body for Bruno compatibility testing. Record=59 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz59
+      Paragraph 60 :: Large text WebSocket message body for Bruno compatibility testing. Record=60 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz60
+      Paragraph 61 :: Large text WebSocket message body for Bruno compatibility testing. Record=61 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz61
+      Paragraph 62 :: Large text WebSocket message body for Bruno compatibility testing. Record=62 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz62
+      Paragraph 63 :: Large text WebSocket message body for Bruno compatibility testing. Record=63 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz63
+      Paragraph 64 :: Large text WebSocket message body for Bruno compatibility testing. Record=64 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz64
+      Paragraph 65 :: Large text WebSocket message body for Bruno compatibility testing. Record=65 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz65
+      Paragraph 66 :: Large text WebSocket message body for Bruno compatibility testing. Record=66 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz66
+      Paragraph 67 :: Large text WebSocket message body for Bruno compatibility testing. Record=67 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz67
+      Paragraph 68 :: Large text WebSocket message body for Bruno compatibility testing. Record=68 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz68
+      Paragraph 69 :: Large text WebSocket message body for Bruno compatibility testing. Record=69 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz69
+      Paragraph 70 :: Large text WebSocket message body for Bruno compatibility testing. Record=70 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz70
+      Paragraph 71 :: Large text WebSocket message body for Bruno compatibility testing. Record=71 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz71
+      Paragraph 72 :: Large text WebSocket message body for Bruno compatibility testing. Record=72 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz72
+      Paragraph 73 :: Large text WebSocket message body for Bruno compatibility testing. Record=73 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz73
+      Paragraph 74 :: Large text WebSocket message body for Bruno compatibility testing. Record=74 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz74
+      Paragraph 75 :: Large text WebSocket message body for Bruno compatibility testing. Record=75 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz75
+      Paragraph 76 :: Large text WebSocket message body for Bruno compatibility testing. Record=76 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz76
+      Paragraph 77 :: Large text WebSocket message body for Bruno compatibility testing. Record=77 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz77
+      Paragraph 78 :: Large text WebSocket message body for Bruno compatibility testing. Record=78 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz78
+      Paragraph 79 :: Large text WebSocket message body for Bruno compatibility testing. Record=79 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz79
+      Paragraph 80 :: Large text WebSocket message body for Bruno compatibility testing. Record=80 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz80
+      Paragraph 81 :: Large text WebSocket message body for Bruno compatibility testing. Record=81 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz81
+      Paragraph 82 :: Large text WebSocket message body for Bruno compatibility testing. Record=82 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz82
+      Paragraph 83 :: Large text WebSocket message body for Bruno compatibility testing. Record=83 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz83
+      Paragraph 84 :: Large text WebSocket message body for Bruno compatibility testing. Record=84 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz84
+      Paragraph 85 :: Large text WebSocket message body for Bruno compatibility testing. Record=85 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz85
+      Paragraph 86 :: Large text WebSocket message body for Bruno compatibility testing. Record=86 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz86
+      Paragraph 87 :: Large text WebSocket message body for Bruno compatibility testing. Record=87 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz87
+      Paragraph 88 :: Large text WebSocket message body for Bruno compatibility testing. Record=88 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz88
+      Paragraph 89 :: Large text WebSocket message body for Bruno compatibility testing. Record=89 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz89
+      Paragraph 90 :: Large text WebSocket message body for Bruno compatibility testing. Record=90 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz90
+      Paragraph 91 :: Large text WebSocket message body for Bruno compatibility testing. Record=91 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz91
+      Paragraph 92 :: Large text WebSocket message body for Bruno compatibility testing. Record=92 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz92
+      Paragraph 93 :: Large text WebSocket message body for Bruno compatibility testing. Record=93 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz93
+      Paragraph 94 :: Large text WebSocket message body for Bruno compatibility testing. Record=94 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz94
+      Paragraph 95 :: Large text WebSocket message body for Bruno compatibility testing. Record=95 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz95
+      Paragraph 96 :: Large text WebSocket message body for Bruno compatibility testing. Record=96 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz96
+      Paragraph 97 :: Large text WebSocket message body for Bruno compatibility testing. Record=97 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz97
+      Paragraph 98 :: Large text WebSocket message body for Bruno compatibility testing. Record=98 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz98
+      Paragraph 99 :: Large text WebSocket message body for Bruno compatibility testing. Record=99 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz99
+      Paragraph 100 :: Large text WebSocket message body for Bruno compatibility testing. Record=100 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz100
+      Paragraph 101 :: Large text WebSocket message body for Bruno compatibility testing. Record=101 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz101
+      Paragraph 102 :: Large text WebSocket message body for Bruno compatibility testing. Record=102 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz102
+      Paragraph 103 :: Large text WebSocket message body for Bruno compatibility testing. Record=103 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz103
+      Paragraph 104 :: Large text WebSocket message body for Bruno compatibility testing. Record=104 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz104
+      Paragraph 105 :: Large text WebSocket message body for Bruno compatibility testing. Record=105 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz105
+      Paragraph 106 :: Large text WebSocket message body for Bruno compatibility testing. Record=106 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz106
+      Paragraph 107 :: Large text WebSocket message body for Bruno compatibility testing. Record=107 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz107
+      Paragraph 108 :: Large text WebSocket message body for Bruno compatibility testing. Record=108 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz108
+      Paragraph 109 :: Large text WebSocket message body for Bruno compatibility testing. Record=109 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz109
+      Paragraph 110 :: Large text WebSocket message body for Bruno compatibility testing. Record=110 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz110
+      Paragraph 111 :: Large text WebSocket message body for Bruno compatibility testing. Record=111 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz111
+      Paragraph 112 :: Large text WebSocket message body for Bruno compatibility testing. Record=112 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz112
+      Paragraph 113 :: Large text WebSocket message body for Bruno compatibility testing. Record=113 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz113
+      Paragraph 114 :: Large text WebSocket message body for Bruno compatibility testing. Record=114 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz114
+      Paragraph 115 :: Large text WebSocket message body for Bruno compatibility testing. Record=115 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz115
+      Paragraph 116 :: Large text WebSocket message body for Bruno compatibility testing. Record=116 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz116
+      Paragraph 117 :: Large text WebSocket message body for Bruno compatibility testing. Record=117 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz117
+      Paragraph 118 :: Large text WebSocket message body for Bruno compatibility testing. Record=118 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz118
+      Paragraph 119 :: Large text WebSocket message body for Bruno compatibility testing. Record=119 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz119
+      Paragraph 120 :: Large text WebSocket message body for Bruno compatibility testing. Record=120 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz120
+      Paragraph 121 :: Large text WebSocket message body for Bruno compatibility testing. Record=121 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz121
+      Paragraph 122 :: Large text WebSocket message body for Bruno compatibility testing. Record=122 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz122
+      Paragraph 123 :: Large text WebSocket message body for Bruno compatibility testing. Record=123 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz123
+      Paragraph 124 :: Large text WebSocket message body for Bruno compatibility testing. Record=124 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz124
+      Paragraph 125 :: Large text WebSocket message body for Bruno compatibility testing. Record=125 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz125
+      Paragraph 126 :: Large text WebSocket message body for Bruno compatibility testing. Record=126 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz126
+      Paragraph 127 :: Large text WebSocket message body for Bruno compatibility testing. Record=127 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz127
+      Paragraph 128 :: Large text WebSocket message body for Bruno compatibility testing. Record=128 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz128
+      Paragraph 129 :: Large text WebSocket message body for Bruno compatibility testing. Record=129 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz129
+      Paragraph 130 :: Large text WebSocket message body for Bruno compatibility testing. Record=130 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz130
+      Paragraph 131 :: Large text WebSocket message body for Bruno compatibility testing. Record=131 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz131
+      Paragraph 132 :: Large text WebSocket message body for Bruno compatibility testing. Record=132 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz132
+      Paragraph 133 :: Large text WebSocket message body for Bruno compatibility testing. Record=133 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz133
+      Paragraph 134 :: Large text WebSocket message body for Bruno compatibility testing. Record=134 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz134
+      Paragraph 135 :: Large text WebSocket message body for Bruno compatibility testing. Record=135 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz135
+      Paragraph 136 :: Large text WebSocket message body for Bruno compatibility testing. Record=136 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz136
+      Paragraph 137 :: Large text WebSocket message body for Bruno compatibility testing. Record=137 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz137
+      Paragraph 138 :: Large text WebSocket message body for Bruno compatibility testing. Record=138 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz138
+      Paragraph 139 :: Large text WebSocket message body for Bruno compatibility testing. Record=139 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz139
+      Paragraph 140 :: Large text WebSocket message body for Bruno compatibility testing. Record=140 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz140
+      Paragraph 141 :: Large text WebSocket message body for Bruno compatibility testing. Record=141 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz141
+      Paragraph 142 :: Large text WebSocket message body for Bruno compatibility testing. Record=142 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz142
+      Paragraph 143 :: Large text WebSocket message body for Bruno compatibility testing. Record=143 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz143
+      Paragraph 144 :: Large text WebSocket message body for Bruno compatibility testing. Record=144 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz144
+      Paragraph 145 :: Large text WebSocket message body for Bruno compatibility testing. Record=145 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz145
+      Paragraph 146 :: Large text WebSocket message body for Bruno compatibility testing. Record=146 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz146
+      Paragraph 147 :: Large text WebSocket message body for Bruno compatibility testing. Record=147 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz147
+      Paragraph 148 :: Large text WebSocket message body for Bruno compatibility testing. Record=148 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz148
+      Paragraph 149 :: Large text WebSocket message body for Bruno compatibility testing. Record=149 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz149
+      Paragraph 150 :: Large text WebSocket message body for Bruno compatibility testing. Record=150 padding=abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz150
+  auth: inherit
+
+settings:
+  timeout: 0
+  keepAliveInterval: 0

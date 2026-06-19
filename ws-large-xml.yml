@@ -1,0 +1,2064 @@
+info:
+  name: WS Large XML Body
+  type: websocket
+  seq: 2
+
+websocket:
+  url: ws://localhost:8080/ws/echo
+  message:
+    type: xml
+    data: |-
+      <?xml version="1.0" encoding="UTF-8"?>
+      <Envelope action="echo" messageType="large-xml">
+        <Header>
+          <Description>Large XML WebSocket message body for Bruno compatibility testing</Description>
+          <GeneratedAt>2026-06-18T12:00:00Z</GeneratedAt>
+        </Header>
+        <Body>
+          <Record id="1">
+            <Uuid>00000000-0000-4000-8000-000000000001</Uuid>
+            <Name>Large payload record number 1 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-1</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx1</Payload>
+          </Record>
+          <Record id="2">
+            <Uuid>00000000-0000-4000-8000-000000000002</Uuid>
+            <Name>Large payload record number 2 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-2</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx2</Payload>
+          </Record>
+          <Record id="3">
+            <Uuid>00000000-0000-4000-8000-000000000003</Uuid>
+            <Name>Large payload record number 3 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-3</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx3</Payload>
+          </Record>
+          <Record id="4">
+            <Uuid>00000000-0000-4000-8000-000000000004</Uuid>
+            <Name>Large payload record number 4 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-4</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx4</Payload>
+          </Record>
+          <Record id="5">
+            <Uuid>00000000-0000-4000-8000-000000000005</Uuid>
+            <Name>Large payload record number 5 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-5</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx5</Payload>
+          </Record>
+          <Record id="6">
+            <Uuid>00000000-0000-4000-8000-000000000006</Uuid>
+            <Name>Large payload record number 6 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-6</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx6</Payload>
+          </Record>
+          <Record id="7">
+            <Uuid>00000000-0000-4000-8000-000000000007</Uuid>
+            <Name>Large payload record number 7 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-7</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx7</Payload>
+          </Record>
+          <Record id="8">
+            <Uuid>00000000-0000-4000-8000-000000000008</Uuid>
+            <Name>Large payload record number 8 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-8</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx8</Payload>
+          </Record>
+          <Record id="9">
+            <Uuid>00000000-0000-4000-8000-000000000009</Uuid>
+            <Name>Large payload record number 9 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-9</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9</Payload>
+          </Record>
+          <Record id="10">
+            <Uuid>00000000-0000-4000-8000-000000000010</Uuid>
+            <Name>Large payload record number 10 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-10</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx10</Payload>
+          </Record>
+          <Record id="11">
+            <Uuid>00000000-0000-4000-8000-000000000011</Uuid>
+            <Name>Large payload record number 11 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-11</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx11</Payload>
+          </Record>
+          <Record id="12">
+            <Uuid>00000000-0000-4000-8000-000000000012</Uuid>
+            <Name>Large payload record number 12 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-12</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx12</Payload>
+          </Record>
+          <Record id="13">
+            <Uuid>00000000-0000-4000-8000-000000000013</Uuid>
+            <Name>Large payload record number 13 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-13</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx13</Payload>
+          </Record>
+          <Record id="14">
+            <Uuid>00000000-0000-4000-8000-000000000014</Uuid>
+            <Name>Large payload record number 14 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-14</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx14</Payload>
+          </Record>
+          <Record id="15">
+            <Uuid>00000000-0000-4000-8000-000000000015</Uuid>
+            <Name>Large payload record number 15 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-15</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx15</Payload>
+          </Record>
+          <Record id="16">
+            <Uuid>00000000-0000-4000-8000-000000000016</Uuid>
+            <Name>Large payload record number 16 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-16</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx16</Payload>
+          </Record>
+          <Record id="17">
+            <Uuid>00000000-0000-4000-8000-000000000017</Uuid>
+            <Name>Large payload record number 17 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-17</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx17</Payload>
+          </Record>
+          <Record id="18">
+            <Uuid>00000000-0000-4000-8000-000000000018</Uuid>
+            <Name>Large payload record number 18 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-18</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx18</Payload>
+          </Record>
+          <Record id="19">
+            <Uuid>00000000-0000-4000-8000-000000000019</Uuid>
+            <Name>Large payload record number 19 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-19</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx19</Payload>
+          </Record>
+          <Record id="20">
+            <Uuid>00000000-0000-4000-8000-000000000020</Uuid>
+            <Name>Large payload record number 20 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-20</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx20</Payload>
+          </Record>
+          <Record id="21">
+            <Uuid>00000000-0000-4000-8000-000000000021</Uuid>
+            <Name>Large payload record number 21 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-21</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx21</Payload>
+          </Record>
+          <Record id="22">
+            <Uuid>00000000-0000-4000-8000-000000000022</Uuid>
+            <Name>Large payload record number 22 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-22</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx22</Payload>
+          </Record>
+          <Record id="23">
+            <Uuid>00000000-0000-4000-8000-000000000023</Uuid>
+            <Name>Large payload record number 23 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-23</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx23</Payload>
+          </Record>
+          <Record id="24">
+            <Uuid>00000000-0000-4000-8000-000000000024</Uuid>
+            <Name>Large payload record number 24 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-24</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx24</Payload>
+          </Record>
+          <Record id="25">
+            <Uuid>00000000-0000-4000-8000-000000000025</Uuid>
+            <Name>Large payload record number 25 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-25</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx25</Payload>
+          </Record>
+          <Record id="26">
+            <Uuid>00000000-0000-4000-8000-000000000026</Uuid>
+            <Name>Large payload record number 26 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-26</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx26</Payload>
+          </Record>
+          <Record id="27">
+            <Uuid>00000000-0000-4000-8000-000000000027</Uuid>
+            <Name>Large payload record number 27 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-27</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx27</Payload>
+          </Record>
+          <Record id="28">
+            <Uuid>00000000-0000-4000-8000-000000000028</Uuid>
+            <Name>Large payload record number 28 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-28</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx28</Payload>
+          </Record>
+          <Record id="29">
+            <Uuid>00000000-0000-4000-8000-000000000029</Uuid>
+            <Name>Large payload record number 29 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-29</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx29</Payload>
+          </Record>
+          <Record id="30">
+            <Uuid>00000000-0000-4000-8000-000000000030</Uuid>
+            <Name>Large payload record number 30 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-30</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx30</Payload>
+          </Record>
+          <Record id="31">
+            <Uuid>00000000-0000-4000-8000-000000000031</Uuid>
+            <Name>Large payload record number 31 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-31</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx31</Payload>
+          </Record>
+          <Record id="32">
+            <Uuid>00000000-0000-4000-8000-000000000032</Uuid>
+            <Name>Large payload record number 32 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-32</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx32</Payload>
+          </Record>
+          <Record id="33">
+            <Uuid>00000000-0000-4000-8000-000000000033</Uuid>
+            <Name>Large payload record number 33 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-33</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx33</Payload>
+          </Record>
+          <Record id="34">
+            <Uuid>00000000-0000-4000-8000-000000000034</Uuid>
+            <Name>Large payload record number 34 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-34</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx34</Payload>
+          </Record>
+          <Record id="35">
+            <Uuid>00000000-0000-4000-8000-000000000035</Uuid>
+            <Name>Large payload record number 35 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-35</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx35</Payload>
+          </Record>
+          <Record id="36">
+            <Uuid>00000000-0000-4000-8000-000000000036</Uuid>
+            <Name>Large payload record number 36 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-36</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx36</Payload>
+          </Record>
+          <Record id="37">
+            <Uuid>00000000-0000-4000-8000-000000000037</Uuid>
+            <Name>Large payload record number 37 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-37</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx37</Payload>
+          </Record>
+          <Record id="38">
+            <Uuid>00000000-0000-4000-8000-000000000038</Uuid>
+            <Name>Large payload record number 38 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-38</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx38</Payload>
+          </Record>
+          <Record id="39">
+            <Uuid>00000000-0000-4000-8000-000000000039</Uuid>
+            <Name>Large payload record number 39 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-39</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx39</Payload>
+          </Record>
+          <Record id="40">
+            <Uuid>00000000-0000-4000-8000-000000000040</Uuid>
+            <Name>Large payload record number 40 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-40</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx40</Payload>
+          </Record>
+          <Record id="41">
+            <Uuid>00000000-0000-4000-8000-000000000041</Uuid>
+            <Name>Large payload record number 41 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-41</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx41</Payload>
+          </Record>
+          <Record id="42">
+            <Uuid>00000000-0000-4000-8000-000000000042</Uuid>
+            <Name>Large payload record number 42 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-42</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx42</Payload>
+          </Record>
+          <Record id="43">
+            <Uuid>00000000-0000-4000-8000-000000000043</Uuid>
+            <Name>Large payload record number 43 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-43</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx43</Payload>
+          </Record>
+          <Record id="44">
+            <Uuid>00000000-0000-4000-8000-000000000044</Uuid>
+            <Name>Large payload record number 44 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-44</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx44</Payload>
+          </Record>
+          <Record id="45">
+            <Uuid>00000000-0000-4000-8000-000000000045</Uuid>
+            <Name>Large payload record number 45 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-45</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx45</Payload>
+          </Record>
+          <Record id="46">
+            <Uuid>00000000-0000-4000-8000-000000000046</Uuid>
+            <Name>Large payload record number 46 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-46</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx46</Payload>
+          </Record>
+          <Record id="47">
+            <Uuid>00000000-0000-4000-8000-000000000047</Uuid>
+            <Name>Large payload record number 47 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-47</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx47</Payload>
+          </Record>
+          <Record id="48">
+            <Uuid>00000000-0000-4000-8000-000000000048</Uuid>
+            <Name>Large payload record number 48 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-48</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx48</Payload>
+          </Record>
+          <Record id="49">
+            <Uuid>00000000-0000-4000-8000-000000000049</Uuid>
+            <Name>Large payload record number 49 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-49</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx49</Payload>
+          </Record>
+          <Record id="50">
+            <Uuid>00000000-0000-4000-8000-000000000050</Uuid>
+            <Name>Large payload record number 50 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-50</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx50</Payload>
+          </Record>
+          <Record id="51">
+            <Uuid>00000000-0000-4000-8000-000000000051</Uuid>
+            <Name>Large payload record number 51 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-51</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx51</Payload>
+          </Record>
+          <Record id="52">
+            <Uuid>00000000-0000-4000-8000-000000000052</Uuid>
+            <Name>Large payload record number 52 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-52</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx52</Payload>
+          </Record>
+          <Record id="53">
+            <Uuid>00000000-0000-4000-8000-000000000053</Uuid>
+            <Name>Large payload record number 53 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-53</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx53</Payload>
+          </Record>
+          <Record id="54">
+            <Uuid>00000000-0000-4000-8000-000000000054</Uuid>
+            <Name>Large payload record number 54 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-54</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx54</Payload>
+          </Record>
+          <Record id="55">
+            <Uuid>00000000-0000-4000-8000-000000000055</Uuid>
+            <Name>Large payload record number 55 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-55</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx55</Payload>
+          </Record>
+          <Record id="56">
+            <Uuid>00000000-0000-4000-8000-000000000056</Uuid>
+            <Name>Large payload record number 56 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-56</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx56</Payload>
+          </Record>
+          <Record id="57">
+            <Uuid>00000000-0000-4000-8000-000000000057</Uuid>
+            <Name>Large payload record number 57 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-57</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx57</Payload>
+          </Record>
+          <Record id="58">
+            <Uuid>00000000-0000-4000-8000-000000000058</Uuid>
+            <Name>Large payload record number 58 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-58</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx58</Payload>
+          </Record>
+          <Record id="59">
+            <Uuid>00000000-0000-4000-8000-000000000059</Uuid>
+            <Name>Large payload record number 59 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-59</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx59</Payload>
+          </Record>
+          <Record id="60">
+            <Uuid>00000000-0000-4000-8000-000000000060</Uuid>
+            <Name>Large payload record number 60 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-60</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx60</Payload>
+          </Record>
+          <Record id="61">
+            <Uuid>00000000-0000-4000-8000-000000000061</Uuid>
+            <Name>Large payload record number 61 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-61</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx61</Payload>
+          </Record>
+          <Record id="62">
+            <Uuid>00000000-0000-4000-8000-000000000062</Uuid>
+            <Name>Large payload record number 62 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-62</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx62</Payload>
+          </Record>
+          <Record id="63">
+            <Uuid>00000000-0000-4000-8000-000000000063</Uuid>
+            <Name>Large payload record number 63 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-63</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx63</Payload>
+          </Record>
+          <Record id="64">
+            <Uuid>00000000-0000-4000-8000-000000000064</Uuid>
+            <Name>Large payload record number 64 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-64</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx64</Payload>
+          </Record>
+          <Record id="65">
+            <Uuid>00000000-0000-4000-8000-000000000065</Uuid>
+            <Name>Large payload record number 65 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-65</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx65</Payload>
+          </Record>
+          <Record id="66">
+            <Uuid>00000000-0000-4000-8000-000000000066</Uuid>
+            <Name>Large payload record number 66 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-66</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx66</Payload>
+          </Record>
+          <Record id="67">
+            <Uuid>00000000-0000-4000-8000-000000000067</Uuid>
+            <Name>Large payload record number 67 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-67</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx67</Payload>
+          </Record>
+          <Record id="68">
+            <Uuid>00000000-0000-4000-8000-000000000068</Uuid>
+            <Name>Large payload record number 68 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-68</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx68</Payload>
+          </Record>
+          <Record id="69">
+            <Uuid>00000000-0000-4000-8000-000000000069</Uuid>
+            <Name>Large payload record number 69 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-69</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx69</Payload>
+          </Record>
+          <Record id="70">
+            <Uuid>00000000-0000-4000-8000-000000000070</Uuid>
+            <Name>Large payload record number 70 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-70</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx70</Payload>
+          </Record>
+          <Record id="71">
+            <Uuid>00000000-0000-4000-8000-000000000071</Uuid>
+            <Name>Large payload record number 71 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-71</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx71</Payload>
+          </Record>
+          <Record id="72">
+            <Uuid>00000000-0000-4000-8000-000000000072</Uuid>
+            <Name>Large payload record number 72 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-72</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx72</Payload>
+          </Record>
+          <Record id="73">
+            <Uuid>00000000-0000-4000-8000-000000000073</Uuid>
+            <Name>Large payload record number 73 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-73</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx73</Payload>
+          </Record>
+          <Record id="74">
+            <Uuid>00000000-0000-4000-8000-000000000074</Uuid>
+            <Name>Large payload record number 74 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-74</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx74</Payload>
+          </Record>
+          <Record id="75">
+            <Uuid>00000000-0000-4000-8000-000000000075</Uuid>
+            <Name>Large payload record number 75 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-75</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx75</Payload>
+          </Record>
+          <Record id="76">
+            <Uuid>00000000-0000-4000-8000-000000000076</Uuid>
+            <Name>Large payload record number 76 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-76</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx76</Payload>
+          </Record>
+          <Record id="77">
+            <Uuid>00000000-0000-4000-8000-000000000077</Uuid>
+            <Name>Large payload record number 77 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-77</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx77</Payload>
+          </Record>
+          <Record id="78">
+            <Uuid>00000000-0000-4000-8000-000000000078</Uuid>
+            <Name>Large payload record number 78 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-78</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx78</Payload>
+          </Record>
+          <Record id="79">
+            <Uuid>00000000-0000-4000-8000-000000000079</Uuid>
+            <Name>Large payload record number 79 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-79</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx79</Payload>
+          </Record>
+          <Record id="80">
+            <Uuid>00000000-0000-4000-8000-000000000080</Uuid>
+            <Name>Large payload record number 80 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-80</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx80</Payload>
+          </Record>
+          <Record id="81">
+            <Uuid>00000000-0000-4000-8000-000000000081</Uuid>
+            <Name>Large payload record number 81 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-81</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx81</Payload>
+          </Record>
+          <Record id="82">
+            <Uuid>00000000-0000-4000-8000-000000000082</Uuid>
+            <Name>Large payload record number 82 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-82</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx82</Payload>
+          </Record>
+          <Record id="83">
+            <Uuid>00000000-0000-4000-8000-000000000083</Uuid>
+            <Name>Large payload record number 83 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-83</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx83</Payload>
+          </Record>
+          <Record id="84">
+            <Uuid>00000000-0000-4000-8000-000000000084</Uuid>
+            <Name>Large payload record number 84 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-84</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx84</Payload>
+          </Record>
+          <Record id="85">
+            <Uuid>00000000-0000-4000-8000-000000000085</Uuid>
+            <Name>Large payload record number 85 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-85</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx85</Payload>
+          </Record>
+          <Record id="86">
+            <Uuid>00000000-0000-4000-8000-000000000086</Uuid>
+            <Name>Large payload record number 86 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-86</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx86</Payload>
+          </Record>
+          <Record id="87">
+            <Uuid>00000000-0000-4000-8000-000000000087</Uuid>
+            <Name>Large payload record number 87 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-87</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx87</Payload>
+          </Record>
+          <Record id="88">
+            <Uuid>00000000-0000-4000-8000-000000000088</Uuid>
+            <Name>Large payload record number 88 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-88</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx88</Payload>
+          </Record>
+          <Record id="89">
+            <Uuid>00000000-0000-4000-8000-000000000089</Uuid>
+            <Name>Large payload record number 89 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-89</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx89</Payload>
+          </Record>
+          <Record id="90">
+            <Uuid>00000000-0000-4000-8000-000000000090</Uuid>
+            <Name>Large payload record number 90 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-90</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx90</Payload>
+          </Record>
+          <Record id="91">
+            <Uuid>00000000-0000-4000-8000-000000000091</Uuid>
+            <Name>Large payload record number 91 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-91</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx91</Payload>
+          </Record>
+          <Record id="92">
+            <Uuid>00000000-0000-4000-8000-000000000092</Uuid>
+            <Name>Large payload record number 92 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-92</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx92</Payload>
+          </Record>
+          <Record id="93">
+            <Uuid>00000000-0000-4000-8000-000000000093</Uuid>
+            <Name>Large payload record number 93 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-93</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx93</Payload>
+          </Record>
+          <Record id="94">
+            <Uuid>00000000-0000-4000-8000-000000000094</Uuid>
+            <Name>Large payload record number 94 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-94</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx94</Payload>
+          </Record>
+          <Record id="95">
+            <Uuid>00000000-0000-4000-8000-000000000095</Uuid>
+            <Name>Large payload record number 95 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-95</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx95</Payload>
+          </Record>
+          <Record id="96">
+            <Uuid>00000000-0000-4000-8000-000000000096</Uuid>
+            <Name>Large payload record number 96 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-96</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx96</Payload>
+          </Record>
+          <Record id="97">
+            <Uuid>00000000-0000-4000-8000-000000000097</Uuid>
+            <Name>Large payload record number 97 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-97</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx97</Payload>
+          </Record>
+          <Record id="98">
+            <Uuid>00000000-0000-4000-8000-000000000098</Uuid>
+            <Name>Large payload record number 98 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-98</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx98</Payload>
+          </Record>
+          <Record id="99">
+            <Uuid>00000000-0000-4000-8000-000000000099</Uuid>
+            <Name>Large payload record number 99 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-99</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx99</Payload>
+          </Record>
+          <Record id="100">
+            <Uuid>00000000-0000-4000-8000-000000000100</Uuid>
+            <Name>Large payload record number 100 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-100</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx100</Payload>
+          </Record>
+          <Record id="101">
+            <Uuid>00000000-0000-4000-8000-000000000101</Uuid>
+            <Name>Large payload record number 101 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-101</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx101</Payload>
+          </Record>
+          <Record id="102">
+            <Uuid>00000000-0000-4000-8000-000000000102</Uuid>
+            <Name>Large payload record number 102 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-102</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx102</Payload>
+          </Record>
+          <Record id="103">
+            <Uuid>00000000-0000-4000-8000-000000000103</Uuid>
+            <Name>Large payload record number 103 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-103</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx103</Payload>
+          </Record>
+          <Record id="104">
+            <Uuid>00000000-0000-4000-8000-000000000104</Uuid>
+            <Name>Large payload record number 104 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-104</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx104</Payload>
+          </Record>
+          <Record id="105">
+            <Uuid>00000000-0000-4000-8000-000000000105</Uuid>
+            <Name>Large payload record number 105 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-105</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx105</Payload>
+          </Record>
+          <Record id="106">
+            <Uuid>00000000-0000-4000-8000-000000000106</Uuid>
+            <Name>Large payload record number 106 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-106</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx106</Payload>
+          </Record>
+          <Record id="107">
+            <Uuid>00000000-0000-4000-8000-000000000107</Uuid>
+            <Name>Large payload record number 107 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-107</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx107</Payload>
+          </Record>
+          <Record id="108">
+            <Uuid>00000000-0000-4000-8000-000000000108</Uuid>
+            <Name>Large payload record number 108 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-108</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx108</Payload>
+          </Record>
+          <Record id="109">
+            <Uuid>00000000-0000-4000-8000-000000000109</Uuid>
+            <Name>Large payload record number 109 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-109</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx109</Payload>
+          </Record>
+          <Record id="110">
+            <Uuid>00000000-0000-4000-8000-000000000110</Uuid>
+            <Name>Large payload record number 110 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-110</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx110</Payload>
+          </Record>
+          <Record id="111">
+            <Uuid>00000000-0000-4000-8000-000000000111</Uuid>
+            <Name>Large payload record number 111 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="1">category-1</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-111</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx111</Payload>
+          </Record>
+          <Record id="112">
+            <Uuid>00000000-0000-4000-8000-000000000112</Uuid>
+            <Name>Large payload record number 112 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="2">category-2</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-112</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx112</Payload>
+          </Record>
+          <Record id="113">
+            <Uuid>00000000-0000-4000-8000-000000000113</Uuid>
+            <Name>Large payload record number 113 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="3">category-3</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-113</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx113</Payload>
+          </Record>
+          <Record id="114">
+            <Uuid>00000000-0000-4000-8000-000000000114</Uuid>
+            <Name>Large payload record number 114 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="4">category-4</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="2">tag-2</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-114</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx114</Payload>
+          </Record>
+          <Record id="115">
+            <Uuid>00000000-0000-4000-8000-000000000115</Uuid>
+            <Name>Large payload record number 115 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="5">category-5</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="3">tag-3</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-115</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx115</Payload>
+          </Record>
+          <Record id="116">
+            <Uuid>00000000-0000-4000-8000-000000000116</Uuid>
+            <Name>Large payload record number 116 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="6">category-6</Category>
+            <Tags>
+              <Tag id="1">tag-1</Tag>
+              <Tag id="4">tag-4</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-116</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx116</Payload>
+          </Record>
+          <Record id="117">
+            <Uuid>00000000-0000-4000-8000-000000000117</Uuid>
+            <Name>Large payload record number 117 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="7">category-7</Category>
+            <Tags>
+              <Tag id="2">tag-2</Tag>
+              <Tag id="5">tag-5</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-117</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx117</Payload>
+          </Record>
+          <Record id="118">
+            <Uuid>00000000-0000-4000-8000-000000000118</Uuid>
+            <Name>Large payload record number 118 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="8">category-8</Category>
+            <Tags>
+              <Tag id="3">tag-3</Tag>
+              <Tag id="6">tag-6</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-118</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx118</Payload>
+          </Record>
+          <Record id="119">
+            <Uuid>00000000-0000-4000-8000-000000000119</Uuid>
+            <Name>Large payload record number 119 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="9">category-9</Category>
+            <Tags>
+              <Tag id="4">tag-4</Tag>
+              <Tag id="0">tag-0</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-119</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx119</Payload>
+          </Record>
+          <Record id="120">
+            <Uuid>00000000-0000-4000-8000-000000000120</Uuid>
+            <Name>Large payload record number 120 for WebSocket XML body testing</Name>
+            <Description>This item exists to inflate the WebSocket XML message body for Bruno large-body regression testing.</Description>
+            <Category id="0">category-0</Category>
+            <Tags>
+              <Tag id="0">tag-0</Tag>
+              <Tag id="1">tag-1</Tag>
+            </Tags>
+            <Metadata>
+              <CreatedAt>2026-06-18T12:00:00Z</CreatedAt>
+              <UpdatedAt>2026-06-18T12:30:00Z</UpdatedAt>
+              <Source>bruno-ws-large-body-collection</Source>
+              <Checksum>sha256-placeholder-120</Checksum>
+            </Metadata>
+            <Payload>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx120</Payload>
+          </Record>
+        </Body>
+      </Envelope>
+  auth: inherit
+
+settings:
+  timeout: 0
+  keepAliveInterval: 0
